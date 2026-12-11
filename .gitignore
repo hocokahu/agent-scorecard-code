@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+# files the samples write when they run
+.monocle/
+frozen_set.json
+refund_disclosure_heldout.json
+test_regression_*.py
+ch07/cases/

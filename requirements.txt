@@ -1,0 +1,11 @@
+# Every sample in the book runs offline with these. Versions tested with the book are in README.md.
+monocle_apptrace>=0.8.16
+monocle_test_tools>=0.8.16
+langchain>=1.5
+langgraph>=1.2
+pytest>=9
+pytest-asyncio>=1.5
+scikit-learn>=1.5
+numpy>=2.0
+# To run the samples on a real model, also install the LangChain package for your provider,
+# for example: pip install langchain-openai   (openai:..., azure_openai:...)
