@@ -2,7 +2,7 @@
 
 Every code sample from the book **The Agent Scorecard: How to Grade LLM and Agent Systems You Can Actually Trust in Production** by Hoc Phan and Carey James.
 
-Each file is exactly the code printed in the book, and each one runs on its own. The samples use the open-source [Monocle](https://github.com/monocle2ai/monocle) libraries (`monocle_apptrace` for tracing and `monocle_test_tools` for trace checks and judges), [LangChain](https://docs.langchain.com/) and [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) to build the agents, and [pytest](https://docs.pytest.org/) to run them as tests.
+The book prints the key part of each file, the lines it explains. This repository holds the complete file, and each one runs on its own. The samples use the open-source [Monocle](https://github.com/monocle2ai/monocle) libraries (`monocle_apptrace` for tracing and `monocle_test_tools` for trace checks and judges), [LangChain](https://docs.langchain.com/) and [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) to build the agents, and [pytest](https://docs.pytest.org/) to run them as tests.
 
 ## Run them
 
