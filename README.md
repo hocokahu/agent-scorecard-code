@@ -4,6 +4,12 @@ Every code sample from the book **The Agent Scorecard: How to Grade LLM and Agen
 
 The book prints the key part of each file, the lines it explains. This repository holds the complete file, and each one runs on its own. The samples use the open-source [Monocle](https://github.com/monocle2ai/monocle) libraries (`monocle_apptrace` for tracing and `monocle_test_tools` for trace checks and judges), [LangChain](https://docs.langchain.com/) and [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) to build the agents, and [pytest](https://docs.pytest.org/) to run them as tests.
 
+## Get the book
+
+- **Paperback and Kindle:** [amazon.com/dp/B0HVMY65Q7](https://www.amazon.com/dp/B0HVMY65Q7)
+- **Free sample (Preface and Chapter 1, PDF):** [sample/the-agent-scorecard-sample.pdf](sample/the-agent-scorecard-sample.pdf)
+- **Author page:** [amazon.com/author/hocphan](https://www.amazon.com/author/hocphan)
+
 ## Run them
 
 ```bash
